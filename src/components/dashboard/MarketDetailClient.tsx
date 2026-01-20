@@ -221,7 +221,7 @@ export default function MarketDetailClient() {
                                     <span className="text-4xl font-black text-green-400 tabular-nums">
                                         {pool.apy.toFixed(2)}% Yearly
                                     </span>
-                                    {pool.apy7dChange !== 0 && (
+                                    {pool.apy7dChange !== undefined && pool.apy7dChange !== 0 && (
                                         <span className={`text-xs font-bold ${pool.apy7dChange > 0 ? 'text-green-500' : 'text-red-500'}`}>
                                             {pool.apy7dChange > 0 ? '↗' : '↘'} {Math.abs(pool.apy7dChange).toFixed(1)}%
                                         </span>
